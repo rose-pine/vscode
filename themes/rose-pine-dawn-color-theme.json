@@ -1,6 +1,7 @@
 {
 	"name": "Rosé Pine Dawn",
 	"type": "light",
+	"semanticHighlighting": true,
 	"colors": {
 		"activityBar.activeBorder": "#575279",
 		"activityBar.background": "#faf4ed",

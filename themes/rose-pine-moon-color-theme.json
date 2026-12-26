@@ -1,6 +1,7 @@
 {
 	"name": "Rosé Pine Moon",
 	"type": "dark",
+	"semanticHighlighting": true,
 	"colors": {
 		"activityBar.activeBorder": "#e0def4",
 		"activityBar.background": "#232136",

@@ -1,4 +1,5 @@
 {
+	"semanticHighlighting": true,
 	"colors": {
 		"activityBar.activeBackground": "",
 		"activityBar.activeBorder": "$text",
